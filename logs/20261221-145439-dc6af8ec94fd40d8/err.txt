@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-b0ya3n1i\main.py", line 2, in <module>
+    if ch=='A':
+       ^^
+NameError: name 'ch' is not defined. Did you mean: 'chu'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-bzenipmm\main.py", line 2, in <module>
+    if ch=='A':
+       ^^
+NameError: name 'ch' is not defined. Did you mean: 'chu'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-wamnc22p\main.py", line 2, in <module>
+    if ch=='A':
+       ^^
+NameError: name 'ch' is not defined. Did you mean: 'chu'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-43os6u62\main.py", line 2, in <module>
+    if ch=='A':
+       ^^
+NameError: name 'ch' is not defined. Did you mean: 'chu'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-r_kuppky\main.py", line 2, in <module>
+    if ch=='A':
+       ^^
+NameError: name 'ch' is not defined. Did you mean: 'chu'?

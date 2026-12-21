@@ -1,0 +1,24 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-o5zdgnxa\main.py", line 5, in <module>
+    prev_char = chr(ord(ch.lower()-1))
+                        ~~~~~~~~~~^~
+TypeError: unsupported operand type(s) for -: 'str' and 'int'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-q12uoycd\main.py", line 5, in <module>
+    prev_char = chr(ord(ch.lower()-1))
+                        ~~~~~~~~~~^~
+TypeError: unsupported operand type(s) for -: 'str' and 'int'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-xrcf697y\main.py", line 5, in <module>
+    prev_char = chr(ord(ch.lower()-1))
+                        ~~~~~~~~~~^~
+TypeError: unsupported operand type(s) for -: 'str' and 'int'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-zhct23f6\main.py", line 5, in <module>
+    prev_char = chr(ord(ch.lower()-1))
+                        ~~~~~~~~~~^~
+TypeError: unsupported operand type(s) for -: 'str' and 'int'

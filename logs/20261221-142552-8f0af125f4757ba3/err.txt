@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-z6v1s3cr\main.py", line 5, in <module>
+    print (ord(b))
+           ~~~^^^
+TypeError: ord() expected string of length 1, but int found
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-bw7qiiz2\main.py", line 5, in <module>
+    print (ord(b))
+           ~~~^^^
+TypeError: ord() expected string of length 1, but int found
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-cruaysfs\main.py", line 5, in <module>
+    print (ord(b))
+           ~~~^^^
+TypeError: ord() expected string of length 1, but int found
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-dl4wonox\main.py", line 5, in <module>
+    print (ord(b))
+           ~~~^^^
+TypeError: ord() expected string of length 1, but int found
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\TUNGBA~1\AppData\Local\Temp\py-run-4yg84xbm\main.py", line 5, in <module>
+    print (ord(b))
+           ~~~^^^
+TypeError: ord() expected string of length 1, but int found
